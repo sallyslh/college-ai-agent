@@ -1,0 +1,10 @@
+python-dotenv
+psycopg2-binary
+openai
+agno
+sqlalchemy
+fastapi
+uvicorn
+python-multipart
+bcrypt
+faster-whisper

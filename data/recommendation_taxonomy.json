@@ -1,0 +1,250 @@
+{
+  "$schema_version": "1.0",
+  "description": "Controlled taxonomy for the course recommendation system. All course metadata and student profiles must use only these predefined values. The LLM must never invent new attributes or values outside this taxonomy.",
+
+  "interest_area": {
+    "description": "What type of subject/domain the course belongs to. A course may have multiple interest areas.",
+    "multi_select": true,
+    "values": [
+      "accounting_finance",
+      "investing_trading",
+      "real_estate",
+      "office_admin",
+      "business_management",
+      "career_skills",
+      "sales_marketing",
+      "beauty_grooming",
+      "mechanical_trade",
+      "metalwork",
+      "plumbing",
+      "solar_energy",
+      "programming_development",
+      "it_infrastructure",
+      "cybersecurity",
+      "office_software",
+      "culinary_baking",
+      "visual_design",
+      "interior_design",
+      "fashion_tailoring",
+      "jewelry_craft",
+      "healthcare_assisting",
+      "fitness_nutrition",
+      "languages",
+      "event_hospitality",
+      "early_childhood_education",
+      "photography",
+      "construction_surveying",
+      "device_repair",
+      "data_science"
+    ],
+    "notes": "This list must be reviewed and reconciled against the real course catalog before implementation. Add/remove values only through a deliberate taxonomy update, not ad hoc per course. The final three values (construction_surveying, device_repair, data_science) were added to cover courses (Quantity Surveyor, Mobile Maintenance, Data Management) that did not cleanly fit any original category â see metadata_notes on those courses for justification."
+  },
+
+  "work_style": {
+    "description": "The nature of the work/activity involved in the course. A course can have multiple work styles.",
+    "multi_select": true,
+    "values": [
+      "creative",
+      "hands_on",
+      "analytical",
+      "technical",
+      "people_facing",
+      "organizational",
+      "precision_detail"
+    ],
+    "notes": "IMPORTANT: 'technical' here refers to the nature of the work (procedures, tools, systems, measurements), NOT academic/technological difficulty. That is captured separately by 'technical_level'. Example: Plumbing can be work_style=technical while technical_level=low."
+  },
+
+  "technical_level": {
+    "description": "The level of technical/academic complexity required to learn or work in the course.",
+    "multi_select": false,
+    "values": ["low", "medium", "high"],
+    "examples": {
+      "high": "Programming",
+      "medium": "Microsoft Office",
+      "low": "Beauty"
+    },
+    "notes": "Do not confuse with work_style: technical."
+  },
+
+  "hands_on_level": {
+    "description": "How much the course depends on practical, physical application of skills.",
+    "multi_select": false,
+    "values": ["low", "medium", "high"],
+    "examples": {
+      "high": "Plumbing",
+      "medium": "Graphic Design",
+      "low": "Programming"
+    }
+  },
+
+  "physical_level": {
+    "description": "The physical demand of the course/work. Distinct from hands_on_level.",
+    "multi_select": false,
+    "values": ["low", "medium", "high"],
+    "examples": {
+      "jewelry": { "hands_on_level": "high", "physical_level": "medium" },
+      "programming": { "hands_on_level": "low", "physical_level": "low" },
+      "plumbing": { "hands_on_level": "high", "physical_level": "high" }
+    }
+  },
+
+  "social_level": {
+    "description": "How much direct interaction with other people is central to the work.",
+    "multi_select": false,
+    "values": ["low", "medium", "high"],
+    "examples": {
+      "high": "Sales",
+      "medium": "Office administration",
+      "low": "Programming"
+    }
+  },
+
+  "goal_fit": {
+    "description": "Which student goals this course meaningfully supports. Should remain light â only assign goals the course genuinely and directly supports, not every theoretically possible use case.",
+    "multi_select": true,
+    "values": [
+      "career_start",
+      "career_advancement",
+      "income_generating_skill",
+      "business_ownership",
+      "personal_interest"
+    ]
+  },
+
+  "gender_default": {
+    "description": "A business-recommendation preference used internally by the backend based on existing catalog strategy. This is NOT an eligibility restriction and must NEVER be surfaced to students as a reason they cannot take a course.",
+    "multi_select": false,
+    "values": ["male", "female", "neutral"],
+    "student_facing": false,
+    "notes": "Backend-only field. A student must never be told they are prohibited from taking a course because of this field."
+  },
+
+  "delivery": {
+    "description": "How the course is delivered. Used for hard filtering when delivery_requirement is true, otherwise a soft preference.",
+    "multi_select": false,
+    "values": ["online", "onsite", "online_and_onsite"]
+  },
+
+  "avoid": {
+    "description": "Things a student wants to avoid. Used for negative scoring against course attributes.",
+    "multi_select": true,
+    "values": [
+      "heavy_theory",
+      "heavy_math",
+      "heavy_computer_work",
+      "working_with_people",
+      "physical_work",
+      "healthcare",
+      "business",
+      "beauty_fashion",
+      "cooking",
+      "nothing"
+    ]
+  },
+
+  "background": {
+    "description": "The student's current situation, collected in Question 1 of the questionnaire.",
+    "multi_select": false,
+    "values": [
+      "student",
+      "working_professional",
+      "career_change",
+      "career_exploration",
+      "learn_something_new"
+    ]
+  },
+
+  "questionnaire_interest_display_mapping": {
+    "description": "Maps user-facing interest labels (Question 2) to one or more internal interest_area taxonomy values. The frontend does not need to expose internal taxonomy names.",
+    "values": {
+      "technology": ["programming_development", "it_infrastructure", "cybersecurity"],
+      "creative": ["visual_design", "interior_design", "photography"],
+      "business": ["business_management", "accounting_finance", "sales_marketing", "office_admin"],
+      "beauty_fashion": ["beauty_grooming", "fashion_tailoring", "jewelry_craft"],
+      "food": ["culinary_baking"],
+      "visual_media": ["photography", "visual_design"],
+      "hands_on": ["plumbing", "mechanical_trade", "metalwork", "solar_energy"],
+      "health": ["healthcare_assisting", "fitness_nutrition"],
+      "languages": ["languages"],
+      "working_with_people": ["sales_marketing", "event_hospitality", "early_childhood_education"],
+      "trades": ["plumbing", "mechanical_trade", "metalwork", "solar_energy"],
+      "design": ["visual_design", "interior_design"],
+      "unsure": []
+    },
+    "notes": "This mapping is a starting point and should be reviewed against the actual catalog."
+  },
+
+  "questionnaire_work_style_mapping": {
+    "description": "Maps user-facing work style labels (Question 3) to internal work_style taxonomy values.",
+    "values": {
+      "problem_solving": ["analytical"],
+      "creative": ["creative"],
+      "hands_on": ["hands_on"],
+      "working_with_people": ["people_facing"],
+      "technology": ["technical"],
+      "organizing": ["organizational"],
+      "technical": ["technical"],
+      "helping_others": ["people_facing"],
+      "working_independently": ["organizational"]
+    }
+  },
+
+  "questionnaire_goal_mapping": {
+    "description": "Maps user-facing goal labels (Question 4) to internal goal_fit taxonomy values.",
+    "values": {
+      "start_new_career": ["career_start"],
+      "advance_current_career": ["career_advancement"],
+      "start_business": ["business_ownership"],
+      "learn_income_generating_skill": ["income_generating_skill"],
+      "get_certificate": ["career_advancement"],
+      "learn_practical_skill": ["income_generating_skill"],
+      "personal_interest": ["personal_interest"],
+      "explore_career": ["career_start"]
+    }
+  },
+
+  "questionnaire_learning_preference_mapping": {
+    "description": "Maps Question 5 (learning preference) directly to hands_on_level rather than a separate redundant course attribute.",
+    "values": {
+      "mostly_theory": "low",
+      "mix_of_theory_and_practice": "medium",
+      "mostly_practical": "high",
+      "hands_on": "high"
+    }
+  },
+
+  "questionnaire_technical_preference_mapping": {
+    "description": "Maps Question 6 directly to technical_level.",
+    "values": {
+      "low": "low",
+      "medium": "medium",
+      "high": "high",
+      "unsure": null
+    }
+  },
+
+  "scoring_weight_dimensions": {
+    "description": "The dimensions used in deterministic scoring. Actual numeric weights belong in a separate recommendation_weights.json config, not here.",
+    "values": [
+      "interest",
+      "work_style",
+      "hands_on",
+      "goal",
+      "technical",
+      "physical",
+      "social"
+    ]
+  },
+
+  "validation_rules": {
+    "description": "Rules the backend must enforce on any LLM-generated metadata or reranking output.",
+    "rules": [
+      "Every value assigned to a course must come from this taxonomy's allowed value lists.",
+      "The LLM must not invent new attributes, dimensions, or values.",
+      "matched_attributes returned by the LLM reranker must be validated against the course's actual approved metadata before being shown to students.",
+      "course_id values returned by the LLM must exist in the database and must have been part of the candidate set supplied to the LLM.",
+      "gender_default must never be exposed directly to students."
+    ]
+  }
+}

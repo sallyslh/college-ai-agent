@@ -1,0 +1,1 @@
+['Byblos', 'Barja', 'Bint Jbeil', 'Marjaayoun', 'Nabatiyeh', 'Saida', 'Tyre']

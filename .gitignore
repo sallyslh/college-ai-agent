@@ -1,0 +1,11 @@
+.env
+__pycache__/
+node_modules/
+*.pyc
+backend/uploads/
+backend/.venv/
+
+# logs and build output
+*.log
+frontend/dist/
+*.tsbuildinfo

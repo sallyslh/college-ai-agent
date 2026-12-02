@@ -1,0 +1,2 @@
+name_en='Jewelry Design (Matrix) تصميم المجوهرات' name_ar='رسم تصاميم المجوهرات'
+name_en='Jewelry Manufacturing صناعة المجوهرات' name_ar='تصميم وحفر قوالب المجوهرات'

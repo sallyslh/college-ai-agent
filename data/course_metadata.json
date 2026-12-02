@@ -1,0 +1,2021 @@
+{
+  "courses": [
+    {
+      "course_id": "DES001",
+      "course_name": "3D MAX",
+      "source_category": "Design",
+      "interest_area": [
+        "visual_design"
+      ],
+      "work_style": [
+        "creative",
+        "technical",
+        "precision_detail"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "medium",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_start",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "3D modeling software used by architects/interior/landscape designers; screen-based creative-technical work."
+    },
+    {
+      "course_id": "DES002",
+      "course_name": "AutoCad 3D",
+      "source_category": "Design",
+      "interest_area": [
+        "visual_design"
+      ],
+      "work_style": [
+        "technical",
+        "precision_detail"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "medium",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_start",
+        "career_advancement"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "2D/3D CAD drafting software used by architects and engineers; precision technical drawing."
+    },
+    {
+      "course_id": "DES003",
+      "course_name": "Cinema 4D",
+      "source_category": "Design",
+      "interest_area": [
+        "visual_design"
+      ],
+      "work_style": [
+        "creative",
+        "technical"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "medium",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "income_generating_skill",
+        "personal_interest"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "3D modeling/animation software, session-based modeling exercises."
+    },
+    {
+      "course_id": "DES004",
+      "course_name": "Graphic Design (Package)",
+      "source_category": "Design",
+      "interest_area": [
+        "visual_design"
+      ],
+      "work_style": [
+        "creative",
+        "precision_detail"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "medium",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_start",
+        "income_generating_skill",
+        "business_ownership"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Illustrator/Photoshop/InDesign package course."
+    },
+    {
+      "course_id": "DES005",
+      "course_name": "Illustrator",
+      "source_category": "Design",
+      "interest_area": [
+        "visual_design"
+      ],
+      "work_style": [
+        "creative",
+        "precision_detail"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "medium",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "income_generating_skill",
+        "personal_interest"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Vector graphics software, session-based exercises."
+    },
+    {
+      "course_id": "DES006",
+      "course_name": "Interior Design (Package)",
+      "source_category": "Design",
+      "interest_area": [
+        "interior_design"
+      ],
+      "work_style": [
+        "creative",
+        "organizational",
+        "precision_detail"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "medium",
+      "physical_level": "low",
+      "social_level": "medium",
+      "goal_fit": [
+        "career_start",
+        "business_ownership"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Covers space design, materials, blueprints and project management for interior work."
+    },
+    {
+      "course_id": "DES007",
+      "course_name": "UI/UX",
+      "source_category": "Design",
+      "interest_area": [
+        "visual_design"
+      ],
+      "work_style": [
+        "creative",
+        "technical",
+        "precision_detail"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "medium",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_start",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Adobe XD & Figma based UI/UX design course."
+    },
+    {
+      "course_id": "DES008",
+      "course_name": "V-Ray",
+      "source_category": "Design",
+      "interest_area": [
+        "visual_design"
+      ],
+      "work_style": [
+        "creative",
+        "technical",
+        "precision_detail"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "medium",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Photorealistic rendering software, likely a companion to 3D modeling courses."
+    },
+    {
+      "course_id": "ITC001",
+      "course_name": "ASP.NET",
+      "source_category": "Computer/IT",
+      "interest_area": [
+        "programming_development"
+      ],
+      "work_style": [
+        "analytical",
+        "technical"
+      ],
+      "technical_level": "high",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_advancement",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Web backend framework using C#/SQL Server; academically technical, screen-based work."
+    },
+    {
+      "course_id": "ITC002",
+      "course_name": "Advanced C#",
+      "source_category": "Computer/IT",
+      "interest_area": [
+        "programming_development"
+      ],
+      "work_style": [
+        "analytical",
+        "technical"
+      ],
+      "technical_level": "high",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_advancement",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Advanced language features (generics, delegates, lambdas)."
+    },
+    {
+      "course_id": "ITC003",
+      "course_name": "Advanced Java",
+      "source_category": "Computer/IT",
+      "interest_area": [
+        "programming_development"
+      ],
+      "work_style": [
+        "analytical",
+        "technical"
+      ],
+      "technical_level": "high",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_advancement",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Advanced language features (streams, reflection, modules)."
+    },
+    {
+      "course_id": "ITC004",
+      "course_name": "Advanced Python",
+      "source_category": "Computer/IT",
+      "interest_area": [
+        "programming_development"
+      ],
+      "work_style": [
+        "analytical",
+        "technical"
+      ],
+      "technical_level": "high",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_advancement",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Advanced language features (decorators, generators, metaprogramming)."
+    },
+    {
+      "course_id": "ITC005",
+      "course_name": "Advanced programming",
+      "source_category": "Computer/IT",
+      "interest_area": [
+        "programming_development"
+      ],
+      "work_style": [
+        "analytical",
+        "technical"
+      ],
+      "technical_level": "high",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_advancement"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Advanced data structures/algorithms building on intro programming."
+    },
+    {
+      "course_id": "ITC006",
+      "course_name": "Angular",
+      "source_category": "Computer/IT",
+      "interest_area": [
+        "programming_development"
+      ],
+      "work_style": [
+        "analytical",
+        "technical"
+      ],
+      "technical_level": "high",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_advancement",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Front-end JS framework."
+    },
+    {
+      "course_id": "ITC007",
+      "course_name": "Bug Hunting",
+      "source_category": "Computer/IT",
+      "interest_area": [
+        "cybersecurity"
+      ],
+      "work_style": [
+        "analytical",
+        "technical"
+      ],
+      "technical_level": "high",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "income_generating_skill",
+        "career_start"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Ethical hacking / bug bounty course; requires basic web tech knowledge."
+    },
+    {
+      "course_id": "ITC008",
+      "course_name": "Cisco CCNA Networks (1, 2, 3)",
+      "source_category": "Computer/IT",
+      "interest_area": [
+        "it_infrastructure"
+      ],
+      "work_style": [
+        "analytical",
+        "technical"
+      ],
+      "technical_level": "high",
+      "hands_on_level": "medium",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_start",
+        "career_advancement"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Networking certification with hands-on virtual lab practice."
+    },
+    {
+      "course_id": "ITC009",
+      "course_name": "Computer Maintenance",
+      "source_category": "Computer/IT",
+      "interest_area": [
+        "it_infrastructure"
+      ],
+      "work_style": [
+        "hands_on",
+        "technical"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "high",
+      "physical_level": "medium",
+      "social_level": "low",
+      "goal_fit": [
+        "career_start",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Hardware assembly/troubleshooting: motherboard, CPU, peripherals, networking."
+    },
+    {
+      "course_id": "ITC010",
+      "course_name": "Cyber Security",
+      "source_category": "Computer/IT",
+      "interest_area": [
+        "cybersecurity"
+      ],
+      "work_style": [
+        "analytical",
+        "technical"
+      ],
+      "technical_level": "high",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_start",
+        "career_advancement"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Cybersecurity awareness and protection fundamentals."
+    },
+    {
+      "course_id": "ITC011",
+      "course_name": "Data Management",
+      "source_category": "Computer/IT",
+      "interest_area": [
+        "data_science"
+      ],
+      "work_style": [
+        "analytical",
+        "technical"
+      ],
+      "technical_level": "high",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_advancement",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Data science fundamentals and analytics -- data types, methodology, analysis techniques. Reclassified from programming_development into a dedicated data_science value, and technical_level raised to high -- this is analytical/statistical work distinct from general software development, closer to advanced analytical disciplines than to building applications."
+    },
+    {
+      "course_id": "ITC012",
+      "course_name": "Database SQL Server",
+      "source_category": "Computer/IT",
+      "interest_area": [
+        "programming_development"
+      ],
+      "work_style": [
+        "analytical",
+        "technical"
+      ],
+      "technical_level": "high",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_advancement",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "SQL Server setup and database fundamentals."
+    },
+    {
+      "course_id": "ITC013",
+      "course_name": "Introduction to programming",
+      "source_category": "Computer/IT",
+      "interest_area": [
+        "programming_development"
+      ],
+      "work_style": [
+        "analytical",
+        "technical"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_start",
+        "personal_interest"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Beginner programming concepts: variables, data types, operators."
+    },
+    {
+      "course_id": "ITC014",
+      "course_name": "Lavarel",
+      "source_category": "Computer/IT",
+      "interest_area": [
+        "programming_development"
+      ],
+      "work_style": [
+        "analytical",
+        "technical"
+      ],
+      "technical_level": "high",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_advancement",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Laravel PHP framework for web applications."
+    },
+    {
+      "course_id": "ITC015",
+      "course_name": "MERN Stack",
+      "source_category": "Computer/IT",
+      "interest_area": [
+        "programming_development"
+      ],
+      "work_style": [
+        "analytical",
+        "technical"
+      ],
+      "technical_level": "high",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_advancement",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Full front-end stack: MongoDB, Express, React, Node."
+    },
+    {
+      "course_id": "ITC016",
+      "course_name": "Microsoft Office Training",
+      "source_category": "Computer/IT",
+      "interest_area": [
+        "office_software"
+      ],
+      "work_style": [
+        "organizational",
+        "technical"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "medium",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_start",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Word, Excel, PowerPoint fundamentals for beginners."
+    },
+    {
+      "course_id": "ITC017",
+      "course_name": "Mobile Application Development (Flutter & Dart)",
+      "source_category": "Computer/IT",
+      "interest_area": [
+        "programming_development"
+      ],
+      "work_style": [
+        "analytical",
+        "technical"
+      ],
+      "technical_level": "high",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_advancement",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Cross-platform mobile app development with Flutter/Dart."
+    },
+    {
+      "course_id": "ITC018",
+      "course_name": "Node JS",
+      "source_category": "Computer/IT",
+      "interest_area": [
+        "programming_development"
+      ],
+      "work_style": [
+        "analytical",
+        "technical"
+      ],
+      "technical_level": "high",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_advancement",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Server-side JavaScript with Node.js."
+    },
+    {
+      "course_id": "ITC019",
+      "course_name": "PHP",
+      "source_category": "Computer/IT",
+      "interest_area": [
+        "programming_development"
+      ],
+      "work_style": [
+        "analytical",
+        "technical"
+      ],
+      "technical_level": "high",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_advancement",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Server-side scripting with PHP, Apache and MySQL."
+    },
+    {
+      "course_id": "ITC020",
+      "course_name": "Web Design (Front End Web)",
+      "source_category": "Computer/IT",
+      "interest_area": [
+        "programming_development"
+      ],
+      "work_style": [
+        "analytical",
+        "technical",
+        "creative"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_start",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "HTML, CSS, JS, Bootstrap, jQuery front-end fundamentals."
+    },
+    {
+      "course_id": "ITC021",
+      "course_name": "Web Development Full Stack",
+      "source_category": "Computer/IT",
+      "interest_area": [
+        "programming_development"
+      ],
+      "work_style": [
+        "analytical",
+        "technical"
+      ],
+      "technical_level": "high",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_advancement",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Full-stack front-end and back-end (Node.js, MongoDB) with hands-on projects."
+    },
+    {
+      "course_id": "ADM001",
+      "course_name": "Accounting + Taxes",
+      "source_category": "Administrative",
+      "interest_area": [
+        "accounting_finance"
+      ],
+      "work_style": [
+        "analytical",
+        "precision_detail"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_start",
+        "career_advancement",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Accounting fundamentals plus applied taxation."
+    },
+    {
+      "course_id": "ADM002",
+      "course_name": "Accounting Level 1",
+      "source_category": "Administrative",
+      "interest_area": [
+        "accounting_finance"
+      ],
+      "work_style": [
+        "analytical",
+        "precision_detail"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_start",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Computerized general accounting using accounting systems (EDM)."
+    },
+    {
+      "course_id": "ADM003",
+      "course_name": "Accounting Level 2",
+      "source_category": "Administrative",
+      "interest_area": [
+        "accounting_finance"
+      ],
+      "work_style": [
+        "analytical",
+        "precision_detail"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_advancement"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Cost accounting, pricing, break-even analysis."
+    },
+    {
+      "course_id": "ADM004",
+      "course_name": "Administrative Assistant",
+      "source_category": "Administrative",
+      "interest_area": [
+        "office_admin"
+      ],
+      "work_style": [
+        "organizational",
+        "people_facing"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "medium",
+      "goal_fit": [
+        "career_start",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Office management, communication, technology and organization skills."
+    },
+    {
+      "course_id": "ADM005",
+      "course_name": "Business Development Skills",
+      "source_category": "Administrative",
+      "interest_area": [
+        "business_management"
+      ],
+      "work_style": [
+        "analytical",
+        "people_facing"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "medium",
+      "goal_fit": [
+        "career_advancement",
+        "business_ownership"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Strategies and techniques for business development."
+    },
+    {
+      "course_id": "ADM006",
+      "course_name": "Business/Project management",
+      "source_category": "Administrative",
+      "interest_area": [
+        "business_management"
+      ],
+      "work_style": [
+        "analytical",
+        "organizational"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "medium",
+      "goal_fit": [
+        "career_advancement",
+        "business_ownership"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Management principles (Robbins & Coulter textbook based)."
+    },
+    {
+      "course_id": "ADM007",
+      "course_name": "Employment decision making and Business English skills",
+      "source_category": "Administrative",
+      "interest_area": [
+        "career_skills",
+        "languages"
+      ],
+      "work_style": [
+        "analytical",
+        "people_facing"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "medium",
+      "goal_fit": [
+        "career_start"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Decision-making models, critical thinking, professional English."
+    },
+    {
+      "course_id": "ADM008",
+      "course_name": "Executive Secretary",
+      "source_category": "Administrative",
+      "interest_area": [
+        "office_admin"
+      ],
+      "work_style": [
+        "organizational",
+        "people_facing"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "medium",
+      "goal_fit": [
+        "career_start",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Administrative and managerial support skills for executives."
+    },
+    {
+      "course_id": "ADM009",
+      "course_name": "HR",
+      "source_category": "Administrative",
+      "interest_area": [
+        "business_management"
+      ],
+      "work_style": [
+        "organizational",
+        "people_facing",
+        "analytical"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "high",
+      "goal_fit": [
+        "career_advancement"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Recruitment, performance evaluation, payroll, HR issue handling."
+    },
+    {
+      "course_id": "ADM010",
+      "course_name": "Internal Auditing and Taxes",
+      "source_category": "Administrative",
+      "interest_area": [
+        "accounting_finance"
+      ],
+      "work_style": [
+        "analytical",
+        "precision_detail"
+      ],
+      "technical_level": "high",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_advancement"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Accounting audit types, procedures and importance."
+    },
+    {
+      "course_id": "ADM011",
+      "course_name": "Job readiness",
+      "source_category": "Administrative",
+      "interest_area": [
+        "career_skills"
+      ],
+      "work_style": [
+        "organizational"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "medium",
+      "goal_fit": [
+        "career_start"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "CV writing, interview skills, professional readiness."
+    },
+    {
+      "course_id": "ADM012",
+      "course_name": "Leadership",
+      "source_category": "Administrative",
+      "interest_area": [
+        "business_management"
+      ],
+      "work_style": [
+        "people_facing",
+        "organizational"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "high",
+      "goal_fit": [
+        "career_advancement"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Leadership Development Program: skills, mindset, case studies."
+    },
+    {
+      "course_id": "ADM013",
+      "course_name": "Life Coach",
+      "source_category": "Administrative",
+      "interest_area": [
+        "career_skills"
+      ],
+      "work_style": [
+        "people_facing"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "high",
+      "goal_fit": [
+        "career_start",
+        "business_ownership",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Foundations of life coaching, practical exercises."
+    },
+    {
+      "course_id": "ADM014",
+      "course_name": "Life and employability  skills",
+      "source_category": "Administrative",
+      "interest_area": [
+        "career_skills"
+      ],
+      "work_style": [
+        "organizational",
+        "people_facing"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "medium",
+      "goal_fit": [
+        "career_start"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Employability curriculum, includes nonprofit-sector context."
+    },
+    {
+      "course_id": "ADM015",
+      "course_name": "Marketing",
+      "source_category": "Administrative",
+      "interest_area": [
+        "sales_marketing"
+      ],
+      "work_style": [
+        "analytical",
+        "creative",
+        "people_facing"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "medium",
+      "goal_fit": [
+        "career_start",
+        "career_advancement",
+        "business_ownership"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Foundational marketing principles, strategy and segmentation."
+    },
+    {
+      "course_id": "ADM016",
+      "course_name": "Procurement and Logistics",
+      "source_category": "Administrative",
+      "interest_area": [
+        "business_management"
+      ],
+      "work_style": [
+        "organizational",
+        "analytical"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "medium",
+      "goal_fit": [
+        "career_advancement"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Procurement process, ethics, and supply-chain responsibilities."
+    },
+    {
+      "course_id": "ADM017",
+      "course_name": "Proposal Writing and Budgeting",
+      "source_category": "Administrative",
+      "interest_area": [
+        "business_management",
+        "career_skills"
+      ],
+      "work_style": [
+        "analytical",
+        "organizational",
+        "precision_detail"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_advancement"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Proposal drafting and budgeting for grants/projects."
+    },
+    {
+      "course_id": "ADM018",
+      "course_name": "Quantity Surveyor",
+      "source_category": "Administrative",
+      "interest_area": [
+        "construction_surveying"
+      ],
+      "work_style": [
+        "analytical",
+        "technical",
+        "precision_detail"
+      ],
+      "technical_level": "high",
+      "hands_on_level": "medium",
+      "physical_level": "medium",
+      "social_level": "low",
+      "goal_fit": [
+        "career_start",
+        "career_advancement"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Land surveying: equipment, distance/angle measurement, leveling, coordinate systems, boundary determination. Reclassified from a forced real_estate fit into a dedicated construction_surveying value -- this is a technical measurement/construction discipline, not a property sales/real estate discipline."
+    },
+    {
+      "course_id": "ADM019",
+      "course_name": "Real Estate Level 1",
+      "source_category": "Administrative",
+      "interest_area": [
+        "real_estate"
+      ],
+      "work_style": [
+        "people_facing",
+        "analytical"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "high",
+      "goal_fit": [
+        "career_start",
+        "income_generating_skill",
+        "business_ownership"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Introductory real estate course outline."
+    },
+    {
+      "course_id": "ADM020",
+      "course_name": "Real Estate Level 2 (High Ticket)",
+      "source_category": "Administrative",
+      "interest_area": [
+        "real_estate",
+        "sales_marketing"
+      ],
+      "work_style": [
+        "people_facing",
+        "analytical"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "high",
+      "goal_fit": [
+        "income_generating_skill",
+        "business_ownership",
+        "career_advancement"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "High-ticket sales and affiliate marketing strategy for real estate."
+    },
+    {
+      "course_id": "ADM021",
+      "course_name": "Sales Management",
+      "source_category": "Administrative",
+      "interest_area": [
+        "sales_marketing"
+      ],
+      "work_style": [
+        "people_facing",
+        "analytical"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "high",
+      "goal_fit": [
+        "career_advancement",
+        "business_ownership"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Sales and marketing strategy applied online and in person."
+    },
+    {
+      "course_id": "HLT001",
+      "course_name": "Dentist Assistant",
+      "source_category": "Health & Sports",
+      "interest_area": [
+        "healthcare_assisting"
+      ],
+      "work_style": [
+        "hands_on",
+        "people_facing",
+        "precision_detail"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "high",
+      "physical_level": "medium",
+      "social_level": "high",
+      "goal_fit": [
+        "career_start",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Sterilizing instruments, assisting during treatment, patient guidance."
+    },
+    {
+      "course_id": "HLT002",
+      "course_name": "First Aid",
+      "source_category": "Health & Sports",
+      "interest_area": [
+        "healthcare_assisting"
+      ],
+      "work_style": [
+        "hands_on",
+        "people_facing"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "high",
+      "physical_level": "medium",
+      "social_level": "medium",
+      "goal_fit": [
+        "career_start",
+        "personal_interest"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Emergency response: CPR, wound/bleeding management, shock/fractures."
+    },
+    {
+      "course_id": "HLT003",
+      "course_name": "Food Safety",
+      "source_category": "Health & Sports",
+      "interest_area": [
+        "healthcare_assisting"
+      ],
+      "work_style": [
+        "analytical",
+        "organizational"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "career_start",
+        "career_advancement"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Process control of chemical/food hazards; compliance-oriented."
+    },
+    {
+      "course_id": "HLT004",
+      "course_name": "Health Care",
+      "source_category": "Health & Sports",
+      "interest_area": [
+        "healthcare_assisting"
+      ],
+      "work_style": [
+        "people_facing",
+        "hands_on"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "medium",
+      "physical_level": "medium",
+      "social_level": "high",
+      "goal_fit": [
+        "career_start",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Introduction to healthcare systems and health-assistant responsibilities."
+    },
+    {
+      "course_id": "HLT005",
+      "course_name": "Nutrition",
+      "source_category": "Health & Sports",
+      "interest_area": [
+        "fitness_nutrition"
+      ],
+      "work_style": [
+        "analytical",
+        "people_facing"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "medium",
+      "goal_fit": [
+        "career_start",
+        "personal_interest",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Nutrients, meal planning, chronic disease prevention, counseling."
+    },
+    {
+      "course_id": "HLT006",
+      "course_name": "Personal Trainer",
+      "source_category": "Health & Sports",
+      "interest_area": [
+        "fitness_nutrition"
+      ],
+      "work_style": [
+        "hands_on",
+        "people_facing"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "high",
+      "physical_level": "high",
+      "social_level": "high",
+      "goal_fit": [
+        "career_start",
+        "income_generating_skill",
+        "business_ownership"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Anatomy, fitness prescription and coaching clients."
+    },
+    {
+      "course_id": "HLT007",
+      "course_name": "Pharmacy Assistant",
+      "source_category": "Health & Sports",
+      "interest_area": [
+        "healthcare_assisting"
+      ],
+      "work_style": [
+        "people_facing",
+        "organizational",
+        "precision_detail"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "medium",
+      "physical_level": "low",
+      "social_level": "high",
+      "goal_fit": [
+        "career_start",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Supporting licensed pharmacists, customer service and operations."
+    },
+    {
+      "course_id": "HLT008",
+      "course_name": "Sports Nutrition",
+      "source_category": "Health & Sports",
+      "interest_area": [
+        "fitness_nutrition"
+      ],
+      "work_style": [
+        "analytical"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "medium",
+      "goal_fit": [
+        "career_advancement",
+        "personal_interest"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Athletic performance nutrition, supplements, meal timing."
+    },
+    {
+      "course_id": "CUL001",
+      "course_name": "Barista",
+      "source_category": "Cooking",
+      "interest_area": [
+        "culinary_baking"
+      ],
+      "work_style": [
+        "hands_on",
+        "people_facing"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "high",
+      "physical_level": "medium",
+      "social_level": "high",
+      "goal_fit": [
+        "career_start",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Coffee preparation and barista role, practical sessions."
+    },
+    {
+      "course_id": "CUL002",
+      "course_name": "Cake Design",
+      "source_category": "Cooking",
+      "interest_area": [
+        "culinary_baking"
+      ],
+      "work_style": [
+        "creative",
+        "hands_on",
+        "precision_detail"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "high",
+      "physical_level": "medium",
+      "social_level": "low",
+      "goal_fit": [
+        "income_generating_skill",
+        "business_ownership",
+        "personal_interest"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Cake decorating: cream, chocolate, fruit, sugar shaping."
+    },
+    {
+      "course_id": "CUL003",
+      "course_name": "Chocolate Design",
+      "source_category": "Cooking",
+      "interest_area": [
+        "culinary_baking"
+      ],
+      "work_style": [
+        "creative",
+        "hands_on",
+        "precision_detail"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "high",
+      "physical_level": "medium",
+      "social_level": "low",
+      "goal_fit": [
+        "income_generating_skill",
+        "business_ownership",
+        "personal_interest"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Tempering, molding, and decorating chocolate."
+    },
+    {
+      "course_id": "CUL004",
+      "course_name": "Occidental Cooking",
+      "source_category": "Cooking",
+      "interest_area": [
+        "culinary_baking"
+      ],
+      "work_style": [
+        "hands_on",
+        "creative"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "high",
+      "physical_level": "medium",
+      "social_level": "low",
+      "goal_fit": [
+        "income_generating_skill",
+        "personal_interest",
+        "business_ownership"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Western cuisine: salads, mains, desserts."
+    },
+    {
+      "course_id": "CUL005",
+      "course_name": "Occidental Sweets",
+      "source_category": "Cooking",
+      "interest_area": [
+        "culinary_baking"
+      ],
+      "work_style": [
+        "hands_on",
+        "creative",
+        "precision_detail"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "high",
+      "physical_level": "medium",
+      "social_level": "low",
+      "goal_fit": [
+        "income_generating_skill",
+        "personal_interest",
+        "business_ownership"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Western pastries and desserts (creams, cakes, tarts)."
+    },
+    {
+      "course_id": "CUL006",
+      "course_name": "Oriental Cooking",
+      "source_category": "Cooking",
+      "interest_area": [
+        "culinary_baking"
+      ],
+      "work_style": [
+        "hands_on",
+        "creative"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "high",
+      "physical_level": "medium",
+      "social_level": "low",
+      "goal_fit": [
+        "income_generating_skill",
+        "personal_interest",
+        "business_ownership"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Traditional Middle Eastern recipes and techniques."
+    },
+    {
+      "course_id": "CUL007",
+      "course_name": "Oriental Sweets",
+      "source_category": "Cooking",
+      "interest_area": [
+        "culinary_baking"
+      ],
+      "work_style": [
+        "hands_on",
+        "creative",
+        "precision_detail"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "high",
+      "physical_level": "medium",
+      "social_level": "low",
+      "goal_fit": [
+        "income_generating_skill",
+        "personal_interest",
+        "business_ownership"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Traditional Middle Eastern sweets (maamoul, baklava, kunafa, etc.)."
+    },
+    {
+      "course_id": "CUL008",
+      "course_name": "Pastry",
+      "source_category": "Cooking",
+      "interest_area": [
+        "culinary_baking"
+      ],
+      "work_style": [
+        "hands_on",
+        "creative",
+        "precision_detail"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "high",
+      "physical_level": "medium",
+      "social_level": "low",
+      "goal_fit": [
+        "income_generating_skill",
+        "personal_interest",
+        "business_ownership"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Breads and pastries (croissants, brioche, baguette, etc.)."
+    },
+    {
+      "course_id": "BEA001",
+      "course_name": "Lashes",
+      "source_category": "Beauty",
+      "interest_area": [
+        "beauty_grooming"
+      ],
+      "work_style": [
+        "hands_on",
+        "precision_detail",
+        "people_facing"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "high",
+      "physical_level": "low",
+      "social_level": "high",
+      "goal_fit": [
+        "income_generating_skill",
+        "business_ownership"
+      ],
+      "gender_default": "female",
+      "metadata_notes": "Lash application techniques, skin prep and tool selection. gender_default corrected to 'female' to match the college owner's confirmed, already-live business rule (see course_reasoning.py _FEMALE_DEFAULT_SUGGESTION_COURSES)."
+    },
+    {
+      "course_id": "BEA002",
+      "course_name": "Makeup",
+      "source_category": "Beauty",
+      "interest_area": [
+        "beauty_grooming"
+      ],
+      "work_style": [
+        "hands_on",
+        "precision_detail",
+        "people_facing"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "high",
+      "physical_level": "low",
+      "social_level": "high",
+      "goal_fit": [
+        "income_generating_skill",
+        "business_ownership"
+      ],
+      "gender_default": "female",
+      "metadata_notes": "Makeup artist training, appearance and technique fundamentals. gender_default corrected to 'female' to match the college owner's confirmed, already-live business rule (see course_reasoning.py _FEMALE_DEFAULT_SUGGESTION_COURSES)."
+    },
+    {
+      "course_id": "BEA003",
+      "course_name": "Men Hairdressing",
+      "source_category": "Beauty",
+      "interest_area": [
+        "beauty_grooming"
+      ],
+      "work_style": [
+        "hands_on",
+        "creative",
+        "people_facing"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "high",
+      "physical_level": "medium",
+      "social_level": "high",
+      "goal_fit": [
+        "career_start",
+        "income_generating_skill",
+        "business_ownership"
+      ],
+      "gender_default": "male",
+      "metadata_notes": "Course title/content explicitly targets men's hairdressing."
+    },
+    {
+      "course_id": "BEA004",
+      "course_name": "Nail Cares",
+      "source_category": "Beauty",
+      "interest_area": [
+        "beauty_grooming"
+      ],
+      "work_style": [
+        "hands_on",
+        "precision_detail",
+        "people_facing"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "high",
+      "physical_level": "low",
+      "social_level": "high",
+      "goal_fit": [
+        "income_generating_skill",
+        "business_ownership"
+      ],
+      "gender_default": "female",
+      "metadata_notes": "Nail care hygiene, health and safety fundamentals. gender_default corrected to 'female' to match the college owner's confirmed, already-live business rule (see course_reasoning.py _FEMALE_DEFAULT_SUGGESTION_COURSES)."
+    },
+    {
+      "course_id": "BEA005",
+      "course_name": "Skin Care",
+      "source_category": "Beauty",
+      "interest_area": [
+        "beauty_grooming"
+      ],
+      "work_style": [
+        "hands_on",
+        "people_facing",
+        "precision_detail"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "high",
+      "physical_level": "low",
+      "social_level": "high",
+      "goal_fit": [
+        "income_generating_skill",
+        "business_ownership"
+      ],
+      "gender_default": "female",
+      "metadata_notes": "Skincare training including business management for aesthetic professionals. gender_default corrected to 'female' to match the college owner's confirmed, already-live business rule (see course_reasoning.py _FEMALE_DEFAULT_SUGGESTION_COURSES)."
+    },
+    {
+      "course_id": "BEA006",
+      "course_name": "Women Hairdressing",
+      "source_category": "Beauty",
+      "interest_area": [
+        "beauty_grooming"
+      ],
+      "work_style": [
+        "hands_on",
+        "creative",
+        "people_facing"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "high",
+      "physical_level": "medium",
+      "social_level": "high",
+      "goal_fit": [
+        "career_start",
+        "income_generating_skill",
+        "business_ownership"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Course title/content explicitly targets women's hairdressing; certified by vocational education directorate. gender_default corrected to 'neutral' per the college owner's confirmed decision -- unlike Men Hairdressing, this one was explicitly left off the male/female-default filter sets in course_reasoning.py."
+    },
+    {
+      "course_id": "FAS001",
+      "course_name": "Tailoring",
+      "source_category": "Fashion",
+      "interest_area": [
+        "fashion_tailoring"
+      ],
+      "work_style": [
+        "creative",
+        "hands_on",
+        "precision_detail"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "high",
+      "physical_level": "medium",
+      "social_level": "low",
+      "goal_fit": [
+        "income_generating_skill",
+        "business_ownership",
+        "personal_interest"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Sewing machine use, fabrics, stitching, garment construction."
+    },
+    {
+      "course_id": "CAR001",
+      "course_name": "Aluminum",
+      "source_category": "Car Electronics",
+      "interest_area": [
+        "metalwork"
+      ],
+      "work_style": [
+        "hands_on",
+        "technical"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "high",
+      "physical_level": "high",
+      "social_level": "low",
+      "goal_fit": [
+        "income_generating_skill",
+        "career_start"
+      ],
+      "gender_default": "male",
+      "metadata_notes": "Aluminum work and blacksmithing: doors, shelves, windows. gender_default corrected to 'male' to match the college owner's confirmed, already-live business rule (see course_reasoning.py _MALE_DEFAULT_SUGGESTION_TRADES) -- the auto-generated 'neutral' value from the metadata pass did not have this local context."
+    },
+    {
+      "course_id": "CAR002",
+      "course_name": "Motorcycle Repair",
+      "source_category": "Car Electronics",
+      "interest_area": [
+        "mechanical_trade"
+      ],
+      "work_style": [
+        "hands_on",
+        "technical"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "high",
+      "physical_level": "high",
+      "social_level": "low",
+      "goal_fit": [
+        "income_generating_skill",
+        "career_start"
+      ],
+      "gender_default": "male",
+      "metadata_notes": "Engines, hydraulics, fault diagnosis and tire repair. gender_default corrected to 'male' to match the college owner's confirmed, already-live business rule (see course_reasoning.py _MALE_DEFAULT_SUGGESTION_TRADES)."
+    },
+    {
+      "course_id": "CAR003",
+      "course_name": "Plumbing",
+      "source_category": "Car Electronics",
+      "interest_area": [
+        "plumbing"
+      ],
+      "work_style": [
+        "hands_on",
+        "technical"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "high",
+      "physical_level": "high",
+      "social_level": "low",
+      "goal_fit": [
+        "career_start",
+        "income_generating_skill"
+      ],
+      "gender_default": "male",
+      "metadata_notes": "Water supply/drainage systems, filtration, water treatment. gender_default corrected to 'male' to match the college owner's confirmed, already-live business rule (see course_reasoning.py _MALE_DEFAULT_SUGGESTION_TRADES)."
+    },
+    {
+      "course_id": "CAR004",
+      "course_name": "Solar System",
+      "source_category": "Car Electronics",
+      "interest_area": [
+        "solar_energy"
+      ],
+      "work_style": [
+        "hands_on",
+        "technical"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "high",
+      "physical_level": "high",
+      "social_level": "low",
+      "goal_fit": [
+        "career_start",
+        "income_generating_skill"
+      ],
+      "gender_default": "male",
+      "metadata_notes": "Solar system design, installation, wiring and troubleshooting. gender_default corrected to 'male' to match the college owner's confirmed, already-live business rule (see course_reasoning.py _MALE_DEFAULT_SUGGESTION_TRADES)."
+    },
+    {
+      "course_id": "OTH001",
+      "course_name": "Content Creation and Branding",
+      "source_category": "Others",
+      "interest_area": [
+        "sales_marketing"
+      ],
+      "work_style": [
+        "creative",
+        "analytical"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "medium",
+      "goal_fit": [
+        "income_generating_skill",
+        "business_ownership",
+        "career_start"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Online promotion of businesses/products/individuals via social platforms."
+    },
+    {
+      "course_id": "OTH002",
+      "course_name": "Crypto Currencies",
+      "source_category": "Others",
+      "interest_area": [
+        "investing_trading"
+      ],
+      "work_style": [
+        "analytical"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "personal_interest",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Blockchain fundamentals, wallets and market analysis."
+    },
+    {
+      "course_id": "OTH003",
+      "course_name": "Digital Marketing Level 2 - Intermediate",
+      "source_category": "Others",
+      "interest_area": [
+        "sales_marketing"
+      ],
+      "work_style": [
+        "analytical",
+        "creative"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "medium",
+      "goal_fit": [
+        "career_advancement",
+        "income_generating_skill"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Content strategy, social listening, competitor analysis."
+    },
+    {
+      "course_id": "OTH004",
+      "course_name": "Digital Marketing Level 3 - Advanced",
+      "source_category": "Others",
+      "interest_area": [
+        "sales_marketing"
+      ],
+      "work_style": [
+        "analytical",
+        "creative"
+      ],
+      "technical_level": "high",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "medium",
+      "goal_fit": [
+        "career_advancement",
+        "business_ownership"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Advanced strategy development, audience targeting."
+    },
+    {
+      "course_id": "OTH005",
+      "course_name": "Event Planning",
+      "source_category": "Others",
+      "interest_area": [
+        "event_hospitality"
+      ],
+      "work_style": [
+        "organizational",
+        "creative",
+        "people_facing"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "medium",
+      "physical_level": "low",
+      "social_level": "high",
+      "goal_fit": [
+        "income_generating_skill",
+        "business_ownership",
+        "career_start"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Client needs, budgets, venues, program coordination."
+    },
+    {
+      "course_id": "OTH006",
+      "course_name": "Forex Trading",
+      "source_category": "Others",
+      "interest_area": [
+        "investing_trading"
+      ],
+      "work_style": [
+        "analytical"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "income_generating_skill",
+        "personal_interest"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Forex market fundamentals and trading basics."
+    },
+    {
+      "course_id": "OTH007",
+      "course_name": "Kindergarten",
+      "source_category": "Others",
+      "interest_area": [
+        "early_childhood_education"
+      ],
+      "work_style": [
+        "people_facing",
+        "creative",
+        "organizational"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "medium",
+      "physical_level": "low",
+      "social_level": "high",
+      "goal_fit": [
+        "career_start",
+        "income_generating_skill"
+      ],
+      "gender_default": "female",
+      "metadata_notes": "Kindergarten pedagogy, children's literature, classroom management. gender_default corrected to 'female' to match the college owner's confirmed, already-live business rule (see course_reasoning.py _FEMALE_DEFAULT_SUGGESTION_COURSES)."
+    },
+    {
+      "course_id": "OTH008",
+      "course_name": "Mobile Maintenance",
+      "source_category": "Others",
+      "interest_area": [
+        "device_repair"
+      ],
+      "work_style": [
+        "hands_on",
+        "technical",
+        "precision_detail"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "high",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "income_generating_skill",
+        "career_start"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Phone repair: fault diagnosis, component inspection, screen/battery replacement, software fixes. Reclassified from mechanical_trade into a dedicated device_repair value, and hands_on_level raised to high -- this is fine, precise electronics repair work, closer in character to jewelry/precision trades than to large mechanical/motor repair (Motorcycle Repair, Aluminum)."
+    },
+    {
+      "course_id": "OTH009",
+      "course_name": "Social Media",
+      "source_category": "Others",
+      "interest_area": [
+        "sales_marketing"
+      ],
+      "work_style": [
+        "creative",
+        "analytical"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "medium",
+      "goal_fit": [
+        "income_generating_skill",
+        "career_start",
+        "business_ownership"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Social strategy, planning, implementation and analytics."
+    },
+    {
+      "course_id": "LAN001",
+      "course_name": "Business English",
+      "source_category": "Languages",
+      "interest_area": [
+        "languages"
+      ],
+      "work_style": [
+        "people_facing",
+        "organizational"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "low",
+      "physical_level": "low",
+      "social_level": "medium",
+      "goal_fit": [
+        "career_advancement",
+        "career_start"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Workplace English communication skills."
+    },
+    {
+      "course_id": "PHO001",
+      "course_name": "Photography",
+      "source_category": "Photography",
+      "interest_area": [
+        "photography"
+      ],
+      "work_style": [
+        "creative",
+        "technical"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "medium",
+      "physical_level": "low",
+      "social_level": "medium",
+      "goal_fit": [
+        "income_generating_skill",
+        "business_ownership",
+        "personal_interest"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Photography and video basics, digital photography fundamentals."
+    },
+    {
+      "course_id": "JEW001",
+      "course_name": "Jewelry Design (Matrix)",
+      "source_category": "Jewelry",
+      "interest_area": [
+        "jewelry_craft"
+      ],
+      "work_style": [
+        "creative",
+        "technical",
+        "precision_detail"
+      ],
+      "technical_level": "medium",
+      "hands_on_level": "medium",
+      "physical_level": "low",
+      "social_level": "low",
+      "goal_fit": [
+        "income_generating_skill",
+        "business_ownership"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "3D jewelry design using Matrix software (requires personal laptop). NOTE: incoming source data had this course's name and category corrupted by character-encoding mojibake (real DB name is 'Jewelry Design (Matrix) تصميم المجوهرات', category 'Jewelry', not 'Unknown') -- corrected here to match the real database record; match by course_id/English name prefix, not the corrupted string, when reconciling."
+    },
+    {
+      "course_id": "JEW002",
+      "course_name": "Jewelry Manufacturing",
+      "source_category": "Jewelry",
+      "interest_area": [
+        "jewelry_craft"
+      ],
+      "work_style": [
+        "hands_on",
+        "precision_detail"
+      ],
+      "technical_level": "low",
+      "hands_on_level": "high",
+      "physical_level": "medium",
+      "social_level": "low",
+      "goal_fit": [
+        "income_generating_skill",
+        "business_ownership",
+        "career_start"
+      ],
+      "gender_default": "neutral",
+      "metadata_notes": "Engraving, shaping, metal-forming and finishing techniques. NOTE: incoming source data had this course's name and category corrupted by character-encoding mojibake (real DB name is 'Jewelry Manufacturing صناعة المجوهرات', category 'Jewelry', not 'Unknown') -- corrected here to match the real database record."
+    }
+  ]
+}

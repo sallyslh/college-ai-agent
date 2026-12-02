@@ -1,0 +1,91 @@
+﻿Category,Course Name,Course Name (AR),Hours,Price (USD),Delivery Mode,Certificate Type
+Beauty,Women Hairdressing,تزيين الشعر النسائي,20,160,On-Campus,official_ministry
+Beauty,Makeup,الماكياج,33,265,On-Campus,official_ministry
+Beauty,Nail Cares,العناية بألاظافر,30,240,On-Campus,official_ministry
+Beauty,Skin Care,العناية بالبشرة,30,240,On-Campus,official_ministry
+Beauty,Lashes,العلاج التجميلي,20,160,On-Campus,official_ministry
+Beauty,Men Hairdressing,تزيين الشعر الرجالي,20,160,On-Campus,official_ministry
+Computer/IT,Introduction to programming,لغات الكمبيوتر,18,235,On-Campus/Online,official_ministry
+Computer/IT,Advanced programming,لغات الكمبيوتر,18,235,On-Campus/Online,official_ministry
+Computer/IT,Advanced C#,لغات الكمبيوتر,20,260,On-Campus/Online,official_ministry
+Computer/IT,Advanced Java,لغات الكمبيوتر,20,260,On-Campus/Online,official_ministry
+Computer/IT,Advanced Python,لغات الكمبيوتر,20,260,On-Campus/Online,official_ministry
+Computer/IT,Angular,أنغولار,23,300,On-Campus/Online,official_ministry
+Computer/IT,Web Design (Front End Web),تصميم صفحات على الانترنت,60,780,On-Campus/Online,official_ministry
+Computer/IT,Web Development Full Stack,تصميم المواقع الالكترونية,60,780,On-Campus/Online,official_ministry
+Computer/IT,PHP,لغات الكمبيوتر,18,235,On-Campus/Online,official_ministry
+Computer/IT,Lavarel,تصميم صفحات على الانترنت,28,365,On-Campus/Online,official_ministry
+Computer/IT,ASP.NET,لغات الكمبيوتر,28,365,On-Campus/Online,official_ministry
+Computer/IT,Node JS,لغات الكمبيوتر,23,300,On-Campus/Online,official_ministry
+Computer/IT,MERN Stack,لغات الكمبيوتر,70,910,On-Campus/Online,official_ministry
+Computer/IT,"Cisco CCNA Networks (1, 2, 3)",ربط شبكات الكمبيوتر,35,455,On-Campus/Online,official_ministry
+Computer/IT,Cyber Security,الأمن السيبراني,45,585,On-Campus/Online,achievement
+Computer/IT,Bug Hunting,اكتشاف الثغرات الأمنية,35,455,Online,official_ministry
+Computer/IT,Computer Maintenance,تركيب وصيانة أجهزة الكمبيوتر,35,455,On-Campus/Online,official_ministry
+Computer/IT,Mobile Application Development (Flutter & Dart),تطوير تطبيقات الهاتف المحمول (فلاتر ودارت),50,650,On-Campus/Online,official_ministry
+Computer/IT,Database SQL Server,قواعد البيانات SQL Server,18,235,On-Campus,official_ministry
+Computer/IT,Data Management,إدارة البيانات,35,455,On-Campus,official_ministry
+Computer/IT,Microsoft Office Training,لغات الكمبيوتر,35,455,On-Campus/Online,official_ministry
+Design,Graphic Design (Package),تصميم اعلانات,60,660,On-Campus/Online,official_ministry
+Design,Cinema 4D,سينما 4D,35,385,On-Campus/Online,official_ministry
+Design,Illustrator,إليستريتور,35,385,On-Campus/Online,official_ministry
+Design,Interior Design (Package),فن هندسة التجميل الداخلي,52,570,On-Campus/Online,official_ministry
+Design,UI/UX,تصميم صفحات على الانترنت,35,385,On-Campus,official_ministry
+Design,AutoCad 3D,رسم هندسي على الكمبيوتر : أتوكاد,20,220,On-Campus/Online,official_ministry
+Design,3D MAX,ثري دي ماكس,20,220,On-Campus/Online,official_ministry
+Design,V-Ray,في-راي,35,385,On-Campus/Online,official_ministry
+Jewelry,Jewelry Manufacturing صناعة المجوهرات,تصميم وحفر قوالب المجوهرات,40,360,On-Campus,official_ministry
+Jewelry,Jewelry Design (Matrix) تصميم المجوهرات,رسم تصاميم المجوهرات,40,360,On-Campus,official_ministry
+Fashion,Tailoring,تفصيل و خياطة,28,250,On-Campus,official_ministry
+Photography,Photography,التصوير الفوتوغرافي,30,270,On-Campus/Online,official_ministry
+Languages,Business English,اللغة الإنكليزية للأعمال,45,270,On-Campus/Online,official_ministry
+Administrative,Accounting Level 1,محاسب عام,30,240,On-Campus/Online,official_ministry
+Administrative,Accounting Level 2,محاسبة - المستوى الثاني,40,320,On-Campus/Online,official_ministry
+Administrative,Accounting + Taxes,المحاسبة والضرائب,35,280,On-Campus,official_ministry
+Administrative,Internal Auditing and Taxes,مدقق حسابات,35,280,On-Campus,official_ministry
+Administrative,Executive Secretary,أمانة سر تنفيذية,35,280,On-Campus/Online,official_ministry
+Administrative,Administrative Assistant,ادارة اعمال المكاتب,35,280,On-Campus/Online,official_ministry
+Administrative,HR,ادارة اعمال المكاتب,35,280,On-Campus/Online,official_ministry
+Administrative,Business/Project management,ادارة اعمال المكاتب,35,280,On-Campus/Online,official_ministry
+Administrative,Business Development Skills,ادارة اعمال المكاتب,35,280,On-Campus/Online,official_ministry
+Administrative,Leadership,ادارة اعمال المكاتب,35,280,On-Campus/Online,official_ministry
+Administrative,Sales Management,ادارة اعمال المكاتب,35,280,On-Campus/Online,official_ministry
+Administrative,Marketing,فني في الإعلان والتسويق,35,280,On-Campus/Online,official_ministry
+Administrative,Real Estate Level 1,العقارات - المستوى الأول,40,320,On-Campus,official_ministry
+Administrative,Real Estate Level 2 (High Ticket),العقارات - المستوى الثاني (الصفقات الكبرى),38,305,On-Campus,official_ministry
+Administrative,Quantity Surveyor,اخصائي في المساحة,35,280,On-Campus,official_ministry
+Administrative,Employment decision making and Business English skills,مهارات اتخاذ قرار التوظيف واللغة الإنكليزية للأعمال,35,280,On-Campus/Online,official_ministry
+Administrative,Life Coach,مدرب حياة,35,280,On-Campus,official_ministry
+Administrative,Job readiness,الجاهزية للعمل,35,280,On-Campus/Online,official_ministry
+Administrative,Life and employability  skills,مهارات الحياة والتأهيل للعمل,35,280,On-Campus/Online,official_ministry
+Administrative,Procurement and Logistics,المشتريات والخدمات اللوجستية,35,280,On-Campus/Online,official_ministry
+Administrative,Proposal Writing and Budgeting,كتابة المقترحات والموازنات,35,280,On-Campus/Online,official_ministry
+Others,Social Media,وسائل التواصل الاجتماعي,30,240,On-Campus/Online,official_ministry
+Others,Content Creation and Branding,صناعة المحتوى والعلامة التجارية,30,240,On-Campus/Online,official_ministry
+Others,Digital Marketing Level 2 - Intermediate,التسويق الرقمي - المستوى الثاني (متوسط),33,265,On-Campus,official_ministry
+Others,Digital Marketing Level 3 - Advanced,التسويق الرقمي - المستوى الثالث (متقدم),54,430,On-Campus,official_ministry
+Others,Forex Trading,عملات و اسهم تجارية,30,240,On-Campus/Online,official_ministry
+Others,Crypto Currencies,عملات و اسهم تجارية,30,240,On-Campus/Online,official_ministry
+Others,Kindergarten,مساعدة حاضنة أطفال,30,240,On-Campus/Online,official_ministry
+Others,Event Planning,اعداد برامج و تنظيم الحفلات,30,240,On-Campus/Online,official_ministry
+Others,Mobile Maintenance,صيانة وتصليح الاجهزة الخليوية,30,240,On-Campus,official_ministry
+Car Electronics,Motorcycle Repair,مساعد ميكانيكي صيانة الدراجات النارية,60,360,On-Campus,official_ministry
+Car Electronics,Plumbing,مهني تمديدات صحية,60,360,On-Campus,official_ministry
+Car Electronics,Aluminum,تقنيات تصنيع وتركيب الالمنيوم,60,360,On-Campus,official_ministry
+Car Electronics,Solar System,الطاقة الشمسية: توليد الكهرباء,60,360,On-Campus,official_ministry
+Health & Sports,Pharmacy Assistant,مساعد صيدلي,30,240,On-Campus/Online,achievement
+Health & Sports,Nutrition,اخصائي في التغذية,30,240,On-Campus/Online,official_ministry
+Health & Sports,Sports Nutrition,التغذية الرياضية,30,240,On-Campus/Online,official_ministry
+Health & Sports,Food Safety,سلامة الغذاء,30,240,On-Campus/Online,official_ministry
+Health & Sports,First Aid,اسعافات أولية,30,240,On-Campus/Online,official_ministry
+Health & Sports,Dentist Assistant,مساعد طبيب اسنان,30,240,On-Campus/Online,official_ministry
+Health & Sports,Personal Trainer,تقنيات التدريب الشخصي,30,240,On-Campus/Online,official_ministry
+Health & Sports,Health Care,مساعد صحي,30,240,On-Campus/Online,official_ministry
+Cooking,Occidental Cooking,اخصائي مطبخ غربي,25,175,On-Campus/Online,official_ministry
+Cooking,Oriental Cooking,اخصائي مطبخ شرقي,25,175,On-Campus/Online,official_ministry
+Cooking,Oriental Sweets,اخصائي حلويات,25,175,On-Campus/Online,official_ministry
+Cooking,Occidental Sweets,اخصائي حلويات,25,175,On-Campus/Online,official_ministry
+Cooking,Chocolate Design,تحضير الشوكولا والبوظة,25,175,On-Campus,official_ministry
+Cooking,Cake Design,طاهي حفر وتزيين,25,175,On-Campus,official_ministry
+Cooking,Pastry,المخبوزات,25,175,On-Campus,official_ministry
+Cooking,Barista,أخصائي تحضير القهوة,25,175,On-Campus,official_ministry
